@@ -1,0 +1,161 @@
+# Copyright (C) 2026 Fernando Pinilla
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-21T11:42:02+00:00\n"
+"Project-Id-Version: Poplienzo – Homepage Image Popup 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/poplienzo\n"
+"X-Domain: poplienzo\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: poplienzo.php:3
+#: includes/admin.php:342
+msgid "Poplienzo – Homepage Image Popup"
+msgstr ""
+
+#. Description of the plugin
+#: poplienzo.php:4
+msgid "Display a scheduled image popup on your homepage, posts page, and one optional page on your site."
+msgstr ""
+
+#. Author of the plugin
+#: poplienzo.php:8
+msgid "Fernando Pinilla"
+msgstr ""
+
+#: includes/admin.php:18
+#: includes/admin.php:19
+msgid "Poplienzo"
+msgstr ""
+
+#: includes/admin.php:118
+msgid "The schedule is invalid. The last valid dates were kept."
+msgstr ""
+
+#: includes/admin.php:314
+msgid "Choose a popup image"
+msgstr ""
+
+#: includes/admin.php:315
+msgid "Use this image"
+msgstr ""
+
+#: includes/admin.php:344
+msgid "Show a centered image popup on the homepage and the posts page."
+msgstr ""
+
+#: includes/admin.php:356
+msgid "General settings"
+msgstr ""
+
+#: includes/admin.php:367
+msgid "Show the popup"
+msgstr ""
+
+#: includes/admin.php:370
+msgid "Turn this off to hide the popup on every page."
+msgstr ""
+
+#: includes/admin.php:379
+msgid "Popup image"
+msgstr ""
+
+#: includes/admin.php:388
+msgid "Popup image preview"
+msgstr ""
+
+#: includes/admin.php:393
+msgid "No image selected"
+msgstr ""
+
+#: includes/admin.php:404
+msgid "Choose image"
+msgstr ""
+
+#: includes/admin.php:407
+msgid "Remove image"
+msgstr ""
+
+#: includes/admin.php:412
+msgid "Choose an image from the Media Library."
+msgstr ""
+
+#: includes/admin.php:421
+msgid "Image link (optional)"
+msgstr ""
+
+#: includes/admin.php:429
+msgid "Image link URL"
+msgstr ""
+
+#: includes/admin.php:433
+msgid "Enter the URL that opens when someone clicks the image. Leave it empty to show the image without a link."
+msgstr ""
+
+#: includes/admin.php:442
+msgid "Closing behavior"
+msgstr ""
+
+#: includes/admin.php:453
+msgid "Close automatically"
+msgstr ""
+
+#: includes/admin.php:456
+msgid "Close the popup after the selected delay, or let visitors dismiss it manually."
+msgstr ""
+
+#: includes/admin.php:459
+msgid "Auto-close delay in seconds"
+msgstr ""
+
+#: includes/admin.php:471
+msgid "Enter a delay from 1 to 3600 seconds. This applies when automatic closing is enabled."
+msgstr ""
+
+#: includes/admin.php:481
+msgid "Extra page URL (optional)"
+msgstr ""
+
+#: includes/admin.php:489
+msgid "Extra page URL"
+msgstr ""
+
+#: includes/admin.php:493
+msgid "Enter a URL on this site to also show the popup on that page. The path is matched without the query string or a trailing slash."
+msgstr ""
+
+#: includes/admin.php:502
+msgid "Schedule (optional)"
+msgstr ""
+
+#: includes/admin.php:506
+msgid "Start date"
+msgstr ""
+
+#: includes/admin.php:515
+msgid "End date"
+msgstr ""
+
+#: includes/admin.php:524
+msgid "The start date is included and the end date is excluded, using the site time zone. Leave either field empty for an open-ended schedule, or both for no date restriction."
+msgstr ""
+
+#: includes/frontend.php:129
+#: includes/frontend.php:157
+msgid "Announcement"
+msgstr ""
+
+#: includes/frontend.php:158
+msgid "Close popup"
+msgstr ""
+
+#: poplienzo.php:53
+msgid "Deactivate Portada Pop to let Poplienzo copy its settings and display the popup."
+msgstr ""

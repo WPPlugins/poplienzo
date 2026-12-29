@@ -1,0 +1,272 @@
+/**
+ * Poplienzo - estilos de la página de opciones (admin).
+ */
+
+/* ── Layout general ─────────────────────────────────────────────────────── */
+
+.poplienzo-admin {
+	max-width: 720px;
+}
+
+.poplienzo-lead {
+	color: #50575e;
+	font-size: 14px;
+	margin-bottom: 24px;
+}
+
+/* ── Grid de tarjetas ───────────────────────────────────────────────────── */
+
+.poplienzo-cards {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+/* ── Tarjeta ────────────────────────────────────────────────────────────── */
+
+.poplienzo-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+	overflow: hidden;
+	transition: box-shadow 0.2s ease;
+}
+
+.poplienzo-card:hover {
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.10);
+}
+
+.poplienzo-card-header {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 14px 20px;
+	background: #f6f7f7;
+	border-bottom: 1px solid #c3c4c7;
+}
+
+.poplienzo-card-header h2 {
+	margin: 0;
+	padding: 0;
+	font-size: 14px;
+	font-weight: 600;
+	color: #1d2327;
+	line-height: 1.4;
+}
+
+.poplienzo-card-icon {
+	font-size: 18px;
+	line-height: 1;
+	flex-shrink: 0;
+}
+
+.poplienzo-card-body {
+	padding: 20px;
+}
+
+.poplienzo-card-body .description {
+	margin: 8px 0 0;
+	color: #646970;
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+/* ── Toggle switch ──────────────────────────────────────────────────────── */
+
+.poplienzo-toggle {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	cursor: pointer;
+	user-select: none;
+}
+
+.poplienzo-toggle input[type="checkbox"] {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+}
+
+.poplienzo-toggle-slider {
+	position: relative;
+	display: inline-block;
+	width: 44px;
+	height: 24px;
+	background: #c3c4c7;
+	border-radius: 12px;
+	flex-shrink: 0;
+	transition: background 0.2s ease;
+}
+
+.poplienzo-toggle-slider::after {
+	content: '';
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 18px;
+	height: 18px;
+	background: #fff;
+	border-radius: 50%;
+	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+	transition: transform 0.2s ease;
+}
+
+.poplienzo-toggle input:checked + .poplienzo-toggle-slider {
+	background: #2271b1;
+}
+
+.poplienzo-toggle input:checked + .poplienzo-toggle-slider::after {
+	transform: translateX(20px);
+}
+
+.poplienzo-toggle input:focus-visible + .poplienzo-toggle-slider {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.poplienzo-toggle-label {
+	font-size: 14px;
+	font-weight: 500;
+	color: #1d2327;
+}
+
+/* ── Selector de imagen ─────────────────────────────────────────────────── */
+
+.poplienzo-image-picker {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.poplienzo-thumb-wrap {
+	position: relative;
+	width: 100%;
+	max-width: 320px;
+	min-height: 160px;
+	border: 2px dashed #c3c4c7;
+	border-radius: 8px;
+	background: #f6f7f7;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	transition: border-color 0.2s ease;
+}
+
+.poplienzo-thumb-wrap:hover {
+	border-color: #2271b1;
+}
+
+.poplienzo-image-preview {
+	display: block;
+	width: 100%;
+	height: auto;
+	max-height: 220px;
+	object-fit: contain;
+	border-radius: 6px;
+}
+
+.poplienzo-thumb-empty {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 6px;
+	color: #a7aaad;
+	padding: 24px;
+	text-align: center;
+}
+
+.poplienzo-thumb-empty span {
+	font-size: 32px;
+	line-height: 1;
+}
+
+.poplienzo-thumb-empty small {
+	font-size: 13px;
+	color: #787c82;
+}
+
+.poplienzo-image-actions {
+	display: flex;
+	gap: 8px;
+	flex-wrap: wrap;
+}
+
+/* ── Inputs ─────────────────────────────────────────────────────────────── */
+
+.poplienzo-input {
+	width: 100%;
+	max-width: 400px;
+}
+
+.poplienzo-seconds-row {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f1;
+}
+
+.poplienzo-seconds-row label {
+	display: block;
+	font-size: 13px;
+	font-weight: 500;
+	color: #50575e;
+	margin-bottom: 6px;
+}
+
+/* ── Rango de fechas ────────────────────────────────────────────────────── */
+
+.poplienzo-date-row {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.poplienzo-date-row label {
+	font-size: 13px;
+	font-weight: 500;
+	color: #50575e;
+	min-width: 50px;
+}
+
+.poplienzo-date-row input[type="date"] {
+	padding: 6px 10px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	font-size: 13px;
+}
+
+/* ── Submit ─────────────────────────────────────────────────────────────── */
+
+.poplienzo-admin .submit {
+	margin-top: 8px;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+
+@media (max-width: 600px) {
+	.poplienzo-card-body {
+		padding: 16px;
+	}
+
+	.poplienzo-thumb-wrap {
+		max-width: 100%;
+	}
+
+	.poplienzo-input {
+		max-width: 100%;
+	}
+
+	.poplienzo-date-row {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 6px;
+	}
+}

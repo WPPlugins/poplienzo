@@ -1,0 +1,161 @@
+# Copyright (C) 2026 Fernando Pinilla
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-21 12:00+0000\n"
+"POT-Creation-Date: 2026-12-21T11:42:02+00:00\n"
+"Project-Id-Version: Poplienzo – Homepage Image Popup 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/poplienzo\n"
+"X-Domain: poplienzo\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: poplienzo.php:3
+#: includes/admin.php:342
+msgid "Poplienzo – Homepage Image Popup"
+msgstr "Poplienzo – Popup de imagen en portada"
+
+#. Description of the plugin
+#: poplienzo.php:4
+msgid "Display a scheduled image popup on your homepage, posts page, and one optional page on your site."
+msgstr "Programa un popup de imagen para la portada, la página de entradas y una página adicional del sitio."
+
+#. Author of the plugin
+#: poplienzo.php:8
+msgid "Fernando Pinilla"
+msgstr "Fernando Pinilla"
+
+#: includes/admin.php:18
+#: includes/admin.php:19
+msgid "Poplienzo"
+msgstr "Poplienzo"
+
+#: includes/admin.php:118
+msgid "The schedule is invalid. The last valid dates were kept."
+msgstr "El rango de fechas es inválido. Se han conservado las últimas fechas válidas."
+
+#: includes/admin.php:314
+msgid "Choose a popup image"
+msgstr "Seleccionar imagen del popup"
+
+#: includes/admin.php:315
+msgid "Use this image"
+msgstr "Usar esta imagen"
+
+#: includes/admin.php:344
+msgid "Show a centered image popup on the homepage and the posts page."
+msgstr "Muestra un popup de imagen centrado en la portada y en la página de entradas."
+
+#: includes/admin.php:356
+msgid "General settings"
+msgstr "Estado general"
+
+#: includes/admin.php:367
+msgid "Show the popup"
+msgstr "Mostrar el popup"
+
+#: includes/admin.php:370
+msgid "Turn this off to hide the popup on every page."
+msgstr "Desactivado: el popup no se muestra en ninguna página."
+
+#: includes/admin.php:379
+msgid "Popup image"
+msgstr "Imagen del popup"
+
+#: includes/admin.php:388
+msgid "Popup image preview"
+msgstr "Vista previa de la imagen del popup"
+
+#: includes/admin.php:393
+msgid "No image selected"
+msgstr "Sin imagen seleccionada"
+
+#: includes/admin.php:404
+msgid "Choose image"
+msgstr "Seleccionar imagen"
+
+#: includes/admin.php:407
+msgid "Remove image"
+msgstr "Quitar imagen"
+
+#: includes/admin.php:412
+msgid "Choose an image from the Media Library."
+msgstr "Elige la imagen del popup desde la Biblioteca de medios."
+
+#: includes/admin.php:421
+msgid "Image link (optional)"
+msgstr "Enlace (opcional)"
+
+#: includes/admin.php:429
+msgid "Image link URL"
+msgstr "URL del enlace de la imagen"
+
+#: includes/admin.php:433
+msgid "Enter the URL that opens when someone clicks the image. Leave it empty to show the image without a link."
+msgstr "URL a la que lleva al hacer clic en la imagen. Déjalo vacío si la imagen no debe ser clicable."
+
+#: includes/admin.php:442
+msgid "Closing behavior"
+msgstr "Comportamiento"
+
+#: includes/admin.php:453
+msgid "Close automatically"
+msgstr "Cerrar automáticamente"
+
+#: includes/admin.php:456
+msgid "Close the popup after the selected delay, or let visitors dismiss it manually."
+msgstr "Activado: el popup desaparece solo tras el tiempo indicado. Desactivado: el popup se queda visible hasta que el usuario lo cierre (botón × o tecla Escape)."
+
+#: includes/admin.php:459
+msgid "Auto-close delay in seconds"
+msgstr "Segundos de autocierre:"
+
+#: includes/admin.php:471
+msgid "Enter a delay from 1 to 3600 seconds. This applies when automatic closing is enabled."
+msgstr "Segundos que el popup permanece visible antes de cerrarse solo (1 a 3600). Solo se aplica si \"Autocierre\" está activado."
+
+#: includes/admin.php:481
+msgid "Extra page URL (optional)"
+msgstr "URL extra (opcional)"
+
+#: includes/admin.php:489
+msgid "Extra page URL"
+msgstr "URL de la página adicional"
+
+#: includes/admin.php:493
+msgid "Enter a URL on this site to also show the popup on that page. The path is matched without the query string or a trailing slash."
+msgstr "Opcional. Si se indica una URL válida del mismo sitio, el popup se mostrará en la portada y solo en esa URL exacta. Vacío: solo en la portada."
+
+#: includes/admin.php:502
+msgid "Schedule (optional)"
+msgstr "Rango de fechas (opcional)"
+
+#: includes/admin.php:506
+msgid "Start date"
+msgstr "Desde:"
+
+#: includes/admin.php:515
+msgid "End date"
+msgstr "Hasta:"
+
+#: includes/admin.php:524
+msgid "The start date is included and the end date is excluded, using the site time zone. Leave either field empty for an open-ended schedule, or both for no date restriction."
+msgstr "Opcional. Si se indica un rango válido, el popup solo se mostrará durante ese período (incluido el día de inicio y excluido el día de fin). Vacío: sin restricción de fechas."
+
+#: includes/frontend.php:129
+#: includes/frontend.php:157
+msgid "Announcement"
+msgstr "Anuncio"
+
+#: includes/frontend.php:158
+msgid "Close popup"
+msgstr "Cerrar popup"
+
+#: poplienzo.php:53
+msgid "Deactivate Portada Pop to let Poplienzo copy its settings and display the popup."
+msgstr "Desactiva Portada Pop para que Poplienzo copie sus ajustes y muestre el popup."
